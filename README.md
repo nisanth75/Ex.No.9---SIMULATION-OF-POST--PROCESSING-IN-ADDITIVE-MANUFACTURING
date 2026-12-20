@@ -46,9 +46,10 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
-<img width="1600" height="900" alt="ff987227-303a-41d2-9582-7ce53981690d" src="https://github.com/user-attachments/assets/6f20bcb7-ed5c-4902-9090-835682d4c045" />
-<img width="1600" height="900" alt="95506383-e5a1-4527-be23-3082fe7a692d" src="https://github.com/user-attachments/assets/2f375a1c-7628-4b95-bc95-350a4377d846" />
-<img width="1600" height="900" alt="4dde088b-b34a-45cf-a75c-78fe9d4ddafe" src="https://github.com/user-attachments/assets/1ab1e3fb-71ec-4f0f-b25a-309e8c56d95c" />
+<img width="763" height="427" alt="98271c56-f0b0-4ea6-a95c-1c3337b26d26" src="https://github.com/user-attachments/assets/272ad404-38b5-4f05-8611-580ec69e8bd5" />
+<img width="831" height="345" alt="510b5590-007f-414e-9c54-a520fb9cdc00" src="https://github.com/user-attachments/assets/d5df79e4-1d28-4986-9324-f50840d4510b" />
+<img width="1038" height="447" alt="20343463-65f6-46a0-ae5e-28eee10108a6" src="https://github.com/user-attachments/assets/07d2ddf6-517e-40ff-a983-340d1619102d" />
+
 
 ### Name:
 ### Register Number:
