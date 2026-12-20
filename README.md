@@ -46,6 +46,9 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="1600" height="900" alt="ff987227-303a-41d2-9582-7ce53981690d" src="https://github.com/user-attachments/assets/6f20bcb7-ed5c-4902-9090-835682d4c045" />
+<img width="1600" height="900" alt="95506383-e5a1-4527-be23-3082fe7a692d" src="https://github.com/user-attachments/assets/2f375a1c-7628-4b95-bc95-350a4377d846" />
+<img width="1600" height="900" alt="4dde088b-b34a-45cf-a75c-78fe9d4ddafe" src="https://github.com/user-attachments/assets/1ab1e3fb-71ec-4f0f-b25a-309e8c56d95c" />
 
 ### Name:
 ### Register Number:
